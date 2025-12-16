@@ -1,0 +1,16 @@
+{
+    "name": "com.parful.claycraft",
+    "author": {
+        "name": "MrBaoquan",
+        "email": "mrma617@gmail.com"
+    },
+    "version": "1.0.0",
+    "displayName": "ClayCraft",
+    "unity": "2019.1",
+    "type": "tool",
+    "changelogUrl": "http://upm.andcrane.com:4873/-/web/detail/com.parful.claycraft",
+    "dependencies": {
+        "com.parful.unihper": "1.25.1104"
+    }
+
+}

@@ -1,0 +1,24 @@
+{
+    "name": "ClayCraft.Runtime",
+    "rootNamespace": "",
+    "references": [
+        "GUID:f5880b1b680bf1643b407bffbb50a990",
+        "GUID:d84275e519c25fe4c8ea91e96f53ae13",
+        "GUID:75469ad4d38634e559750d17036d5f7c",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:560b04d1a97f54a4e82edc0cbbb69285",
+        "GUID:5b70f83da6937434491f26e0fd0cd099",
+        "GUID:d8b63aba1907145bea998dd612889d6b",
+        "GUID:951bebd3a09ee67408dbf1e0bf19ae8c",
+        "GUID:cec9848704c49724192ff47f9b3e9156"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5655574157298609759
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8335170685949665967}
+  - component: {fileID: 8626794075253407654}
+  m_Layer: 0
+  m_Name: LeapController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8335170685949665967
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5655574157298609759}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 7
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8626794075253407654
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5655574157298609759}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 440d153d0959aff47bd96bdb717a8266, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  potteryScaler: {fileID: 0}
+  interactionIndicator: {fileID: 0}
+  indicatorRadius: 0.03
+  indicatorOffset: 0.015
+  indicatorColor: {r: 1, g: 0.5, b: 0, a: 0.85}
+  stretchSensitivity: 1
+  verticalSensitivity: 2.5
+  stretchDeadZone: 0.001
+  verticalDeadZone: 0.0008
+  logGestures: 1
+  grabThreshold: 0.684
+  releaseThreshold: 0.29
+  heightOffsetRange: {x: -0.04, y: 0.04}
+  leapReferenceCenter: {x: 0, y: 0.2, z: 0}
+  palmAlignmentThreshold: 0.45
+  orientationSmoothing: 0.35
+  poseConfirmationFrames: 2
